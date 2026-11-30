@@ -4,7 +4,7 @@
 
 [Hype 스튜디오 열기 →](https://hype.trendswhat.com/)
 
-![Hype 스튜디오에 ‘경주 월정교의 밤 풍경을 30초 여행 영상으로 만들어줘’라고 입력한 화면](./assets/hype-studio.png)
+![Hype 스튜디오에 ‘경주 월정교의 밤 풍경을 30초 여행 영상으로 만들어줘’라고 입력한 화면](https://raw.githubusercontent.com/hype-video-studio/.github/main/profile/assets/hype-studio.png)
 
 ## 같은 경주 야경도, 어떤 이야기로 들려줄까요?
 
